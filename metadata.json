@@ -1,0 +1,6 @@
+{
+  "name": "APEX 40 — World Rally Racing",
+  "description": "A 3D WebGL car racing game featuring 40 distinct levels across snowy mountains, scorching deserts, dense forests, coastal cliffs, volcanic calderas, red canyons, sakura valleys, and aurora tundra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
